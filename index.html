@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Muqsit Islam — 3D Vision &amp; Visual SLAM Researcher</title>
-  <meta name="description" content="Muqsit Islam — graduate researcher in 3D vision, visual SLAM and perception systems. Erasmus Mundus IPCV. Available for a 6-month research internship from February 2027." />
+  <title>Muqsit Islam — 3D Perception &amp; Embodied Vision</title>
+  <meta name="description" content="Graduate researcher in 3D perception and visual SLAM. Erasmus Mundus scholar and incoming Vicomtech research intern. Seeking a funded PhD in Europe from September 2027." />
   <meta name="author" content="Muqsit Islam" />
   <link rel="canonical" href="https://muqsitamir.github.io/" />
 
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Muqsit Islam — 3D Vision &amp; Visual SLAM Researcher" />
-  <meta property="og:description" content="Graduate researcher in 3D vision, visual SLAM and perception systems. Available for a 6-month research internship from February 2027." />
+  <meta property="og:title" content="Muqsit Islam — 3D Perception &amp; Embodied Vision" />
+  <meta property="og:description" content="Erasmus Mundus scholar and incoming Vicomtech research intern in LiDAR perception. Seeking a funded PhD in 3D perception, embodied vision or autonomous systems in Europe from September 2027." />
   <meta property="og:url" content="https://muqsitamir.github.io/" />
   <meta property="og:image" content="https://muqsitamir.github.io/images/profile.jpeg" />
   <meta name="twitter:card" content="summary" />
@@ -39,7 +39,7 @@
     "alternateName": "Muhammad Muqsit Islam",
     "url": "https://muqsitamir.github.io/",
     "image": "https://muqsitamir.github.io/images/profile.jpeg",
-    "jobTitle": "Graduate Researcher, 3D Vision and Visual SLAM",
+    "jobTitle": "Graduate Researcher, 3D Perception and Visual SLAM",
     "email": "mailto:islammuqsit7@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Bordeaux", "addressCountry": "FR" },
     "alumniOf": [
@@ -603,6 +603,21 @@
     .feature .card-text { max-width: 74ch; }
     .feature .card-text p { font-size: 15.5px; }
 
+    .research-figure { margin: 24px 0 0; }
+    .research-figure img {
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+    }
+    .research-figure figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-3);
+    }
+
     .pipeline {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -700,6 +715,7 @@
     /* ---------- Background ---------- */
     .timeline { margin-top: 32px; }
     .tl-item {
+      scroll-margin-top: calc(var(--header-h) + 24px);
       display: grid;
       grid-template-columns: 140px minmax(0, 1fr);
       gap: 28px;
@@ -987,14 +1003,18 @@
           <div>
             <p class="status">
               <span class="dot" aria-hidden="true"></span>
-              <span><strong>Open to research internships</strong> · 6 months from February 2027</span>
+              <span><strong>Seeking a funded PhD in Europe</strong> · September 2027</span>
             </p>
             <h1>Muqsit Islam</h1>
-            <p class="hero-role">3D Vision<span class="sep">/</span>Visual SLAM<span class="sep">/</span>Perception Systems</p>
+            <p class="hero-role">3D Perception<span class="sep">/</span>Embodied Vision<span class="sep">/</span>Autonomous Systems</p>
             <p class="hero-lede">
-              I’m a graduate researcher working on 3D vision and visual SLAM. Before my master’s, I took perception
-              systems from research prototype to <em>unattended deployment in remote forests</em>. I’m now an
-              Erasmus Mundus scholar in Image Processing and Computer Vision, based in Bordeaux for my last semester of coursework.
+              I’m a final-year Erasmus Mundus scholar in Image Processing and Computer Vision, based in Bordeaux.
+              My work spans <em>3D semantic mapping and visual SLAM</em>, evaluation under domain shift, and vision
+              systems deployed in remote environments.
+            </p>
+            <p class="hero-lede">
+              I’ll join <a class="inline-link" href="#vicomtech">Vicomtech as a research intern</a> for my master’s
+              thesis from February to July 2027, studying LiDAR data selection for autonomous driving.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="files/Muqsit_Islam_CV.pdf" target="_blank" rel="noopener">
@@ -1029,14 +1049,14 @@
             <p>Feed-forward geometry, submap alignment, and semantic 3D maps that stay consistent over long sequences.</p>
           </div>
           <div class="interest">
-            <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-anatomy"/></svg></span>
-            <h3>Medical image harmonization</h3>
-            <p>Removing scanner effects from multi-site brain MRI without changing the anatomy, and measuring that honestly.</p>
+            <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-cube"/></svg></span>
+            <h3>Embodied vision &amp; autonomous systems</h3>
+            <p>Scene understanding, object tracking and point-cloud geometry that connect perception to navigation.</p>
           </div>
           <div class="interest">
             <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-mountain"/></svg></span>
-            <h3>Perception in the field</h3>
-            <p>Detection systems that keep running unattended on remote camera feeds, far from the lab.</p>
+            <h3>Reliable perception</h3>
+            <p>Evaluating models under domain shift and bringing vision systems into demanding outdoor deployments.</p>
           </div>
         </div>
       </div>
@@ -1050,6 +1070,10 @@
         </div>
       </div>
       <ol class="news reveal">
+        <li>
+          <time datetime="2026-11">Nov 2026</time>
+          <p>Accepted a master’s thesis internship at <b>Vicomtech</b> for February–July 2027, on selecting LiDAR data for autonomous driving through geometric diversity. <a class="inline-link" href="#vicomtech">Planned research</a></p>
+        </li>
         <li>
           <time datetime="2026-10">Oct 2026</time>
           <p>Submitted my first-author paper on how MRI harmonization is evaluated to <b>ISBI 2027</b>. <a class="inline-link" href="https://arxiv.org/abs/2610.14140v1" target="_blank" rel="noopener">Preprint</a></p>
@@ -1128,93 +1152,67 @@
       </div>
 
       <div class="projects">
-        <!-- LATCH -->
-        <article class="card feature reveal" id="latch">
+        <!-- Featured 3D perception research -->
+        <article class="card feature reveal" id="scenevggt">
           <div class="feature-head">
             <div>
-              <span class="eyebrow">What I’m working on now</span>
-              <h3>LATCH</h3>
-              <p class="feature-expansion"><span class="hl">L</span>atent <span class="hl">A</span>natomy-preserving <span class="hl">T</span>ransport for <span class="hl">C</span>ross-site <span class="hl">H</span>armonization</p>
+              <span class="eyebrow">3D perception · Visual SLAM</span>
+              <h3>SceneVGGT</h3>
+              <p class="feature-expansion">Online 3D semantic mapping for scene understanding and assistive navigation.</p>
             </div>
-            <span class="badge warn"><span class="dot-sm"></span>In progress</span>
+            <span class="badge ok"><span class="dot-sm"></span>ICIP 2026 · Accepted</span>
           </div>
           <div class="card-text">
             <p>
-              Brain MRI from different hospitals looks different for reasons that have nothing to do with the brain,
-              such as the scanner and the acquisition protocol, and models trained on that data learn those differences
-              instead of biology. The hard part of harmonization is removing the scanner without changing the anatomy.
+              A sliding-window pipeline built on VGGT’s feed-forward geometry. Local submaps are aligned through
+              camera poses, and 2D instance masks are lifted into persistent 3D objects for semantic mapping and
+              change detection. A floor-plane map supports a proof-of-concept navigation module, with a full-pipeline
+              GPU memory footprint of approximately 17&nbsp;GB across long sequences.
             </p>
             <p>
-              LATCH works on whole 3D volumes in the latent space of a pretrained 3D autoencoder, moving each scan
-              toward a reference site while keeping its anatomy in place. It follows on from my HarmonIt audit:
-              the goal is a method that holds up under the stricter evaluation that audit argues for.
+              <b>My contribution:</b> pipeline implementation, semantic tracking, ScanNet++ benchmarking,
+              result analysis and manuscript revision as part of the Hungarian Bionic Vision Center team.
             </p>
           </div>
-
-          <ol class="pipeline" aria-label="How LATCH works, at a high level">
-            <li class="step">
-              <span class="step-k">Input</span>
-              <strong>3D brain MRI</strong>
-              <span class="step-s">a T1 scan from any site</span>
-            </li>
-            <li class="step frozen">
-              <span class="step-k">Encode</span>
-              <strong>Pretrained 3D autoencoder</strong>
-              <span class="step-s">compresses the volume to a compact latent</span>
-            </li>
-            <li class="step trained">
-              <span class="step-k">Harmonize</span>
-              <strong>Latent model</strong>
-              <span class="step-s">moves the scan toward a reference site</span>
-            </li>
-            <li class="step frozen">
-              <span class="step-k">Decode</span>
-              <strong>Harmonized scan</strong>
-              <span class="step-s">back on the scan’s own grid</span>
-            </li>
-            <li class="step">
-              <span class="step-k">Evaluate</span>
-              <strong>HarmonIt audit</strong>
-              <span class="step-s">the stricter test from my ISBI paper</span>
-            </li>
-          </ol>
-          <p class="pipeline-note">
-            <svg class="i" aria-hidden="true"><use href="#i-anatomy"/></svg>
-            <span><b>Anatomy stays put.</b> The harmonization step is trained with an anatomy-consistency constraint, so it changes how the scan looks, not the brain in it.</span>
-          </p>
-
+          <figure class="research-figure">
+            <img src="images/scenevggt-results.png" alt="SceneVGGT office-scene results: RGB reconstruction, semantic 3D map and a top-down navigation route" width="2208" height="799" loading="lazy" decoding="async" />
+            <figcaption>RGB reconstruction, semantic mapping and a navigation route. Figure 1 from our <a class="inline-link" href="https://arxiv.org/abs/2602.15899" target="_blank" rel="noopener">SceneVGGT paper</a> (CC BY 4.0).</figcaption>
+          </figure>
           <div class="feature-foot">
-            <div class="tags"><span class="tag">3D generative models</span><span class="tag">Brain MRI</span><span class="tag">Domain shift</span><span class="tag">PyTorch</span><span class="tag">MONAI</span></div>
+            <div class="tags"><span class="tag">Visual SLAM</span><span class="tag">3D reconstruction</span><span class="tag">Semantic tracking</span><span class="tag">ScanNet++</span></div>
             <div class="links">
-              <span class="link-chip muted" title="Released with the paper"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Code released with the paper</span>
-              <a class="link-chip" href="#harmonit"><svg class="i" aria-hidden="true"><use href="#i-arrow-r"/></svg>HarmonIt audit</a>
+              <a class="link-chip" href="https://hbvc-ai.github.io/SceneVGGT/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Project &amp; demos</a>
+              <a class="link-chip" href="https://github.com/HBVC-AI/SceneVGGT" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+              <a class="link-chip" href="https://huggingface.co/papers/2602.15899" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Hugging Face</a>
             </div>
           </div>
         </article>
 
         <div class="grid-2">
-          <!-- SceneVGGT -->
-          <article class="card reveal">
+          <!-- Ongoing research -->
+          <article class="card reveal" id="latch">
             <div class="card-top">
-              <span class="eyebrow">3D vision · Visual SLAM</span>
-              <span class="badge ok">ICIP 2026</span>
+              <span class="eyebrow">3D generative modelling · Domain shift</span>
+              <span class="badge warn">In progress</span>
             </div>
-            <h3>SceneVGGT</h3>
-            <p class="card-sub">Online 3D semantic SLAM for indoor scene understanding and assistive navigation.</p>
+            <h3>LATCH</h3>
+            <p class="card-sub">Anatomy-conditioned 3D generation for brain-MRI harmonization.</p>
             <div class="card-text">
               <p>
-                A sliding-window SLAM pipeline built on VGGT’s feed-forward geometry. Local submaps are aligned by
-                camera pose, so the map stays consistent over long sequences while GPU memory stays under 17&nbsp;GB.
-                2D instance masks are lifted to persistent 3D objects for change detection and placed on an estimated
-                floor plane for navigation.
+                Developing conditional flow matching in a frozen pretrained 3D VAE’s latent space, conditioned on
+                tissue maps and a target-site label. A 3D U-Net generator and an anatomy-consistency loss aim to
+                change acquisition appearance while preserving anatomical structure.
               </p>
-              <p>I implemented pipeline components, ran the ScanNet++ benchmarks, and worked on the analysis and revision.</p>
+              <p>
+                Evaluation is ongoing with retrained site classifiers, anatomical overlap across 133 structures and
+                travelling-subject consistency. Supervised by Dr. Pierrick Coupé and Dr. José M. Martínez.
+              </p>
             </div>
             <div class="card-foot">
-              <div class="tags"><span class="tag">VGGT</span><span class="tag">SLAM</span><span class="tag">3D reconstruction</span><span class="tag">ScanNet++</span></div>
+              <div class="tags"><span class="tag">Flow matching</span><span class="tag">3D generation</span><span class="tag">Domain shift</span><span class="tag">PyTorch</span></div>
               <div class="links">
-                <a class="link-chip" href="https://hbvc-ai.github.io/SceneVGGT/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Project page</a>
-                <a class="link-chip" href="https://arxiv.org/abs/2602.15899" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-paper"/></svg>Paper</a>
+                <span class="link-chip muted"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Code not yet public</span>
+                <a class="link-chip" href="#harmonit"><svg class="i" aria-hidden="true"><use href="#i-arrow-r"/></svg>HarmonIt audit</a>
               </div>
             </div>
           </article>
@@ -1326,13 +1324,25 @@
       </div>
 
       <ol class="timeline">
+        <li class="tl-item reveal" id="vicomtech">
+          <div class="tl-date">Feb – Jul 2027</div>
+          <div class="tl-body">
+            <span class="eyebrow">Incoming · Offer accepted</span>
+            <h3>Research Assistant Intern · Master’s Thesis</h3>
+            <p class="tl-org"><a href="https://www.vicomtech.org/en/" target="_blank" rel="noopener">Vicomtech</a> · Donostia / San Sebastián, Spain</p>
+            <p class="tl-text"><b>Efficient Selection of LiDAR Data for Autonomous Driving Annotation via Geometric Diversity.</b></p>
+            <p class="tl-text">Planned research on geometry-based point-cloud representations, scene similarity and diversity-based data selection. The work will evaluate annotation subsets by training 3D object detectors on public autonomous-driving datasets and comparing selection strategies.</p>
+            <p class="tl-text">Scheduled for 1 February–16 July 2027 in the Connected and Cooperative Automated Systems department, supervised by Dr. Nerea Aranjuelo.</p>
+          </div>
+        </li>
         <li class="tl-item reveal">
-          <div class="tl-date">2025 – now</div>
+          <div class="tl-date">2025 – 2027</div>
           <div class="tl-body">
             <span class="eyebrow">Master’s</span>
             <h3>Erasmus Mundus Joint Master’s in Image Processing &amp; Computer Vision</h3>
             <p class="tl-org"><a href="https://ipcv.eu/" target="_blank" rel="noopener">IPCV</a> · Budapest, Madrid and Bordeaux</p>
-            <p class="tl-text">A semester each at Pázmány Péter Catholic University, Universidad Autónoma de Madrid and Université de Bordeaux. My harmonization research is supervised by Dr. Pierrick Coupé (LaBRI) and Dr. José M. Martínez (UAM).</p>
+            <p class="tl-text">Final year of the joint programme across Pázmány Péter Catholic University, Universidad Autónoma de Madrid and Université de Bordeaux. Academic honours at Pázmány (4.94/5), and 8.66/10 at UAM.</p>
+            <p class="tl-text">Current research on 3D generative modelling and evaluation under domain shift, supervised by Dr. Pierrick Coupé (LaBRI) and Dr. José M. Martínez (UAM).</p>
           </div>
         </li>
         <li class="tl-item reveal">
@@ -1375,10 +1385,11 @@
       <section class="contact reveal" id="contact" aria-labelledby="contact-title">
         <div>
           <span class="eyebrow">Contact</span>
-          <h2 id="contact-title">Looking for a research internship from February&nbsp;2027</h2>
+          <h2 id="contact-title">Seeking a funded PhD from September&nbsp;2027</h2>
           <p>
-            A 6-month placement in 3D vision, visual SLAM, perception, or medical imaging.
-            If your team works on any of these, I’d be glad to talk.
+            I’m looking for funded PhD opportunities in Europe in 3D perception, embodied vision and autonomous systems.
+            I’d welcome conversations with supervisors working on 3D scene understanding, geometric learning or
+            perception for navigation, with a preferred start in September 2027.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="mailto:islammuqsit7@gmail.com">
@@ -1416,7 +1427,7 @@
 
   <footer class="site-footer">
     <div class="container footer-row">
-      <span>© 2026 Muqsit Islam · Updated October 2026</span>
+      <span>© 2026 Muqsit Islam · Updated November 2026</span>
       <nav aria-label="Profiles">
         <a href="https://github.com/muqsitamir" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/muqsitamir/" target="_blank" rel="noopener">LinkedIn</a>
