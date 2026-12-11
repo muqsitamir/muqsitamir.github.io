@@ -1006,11 +1006,13 @@
               <span><strong>Seeking a funded PhD in Europe</strong> · September 2027</span>
             </p>
             <h1>Muqsit Islam</h1>
-            <p class="hero-role">3D Perception<span class="sep">/</span>Embodied Vision<span class="sep">/</span>Autonomous Systems</p>
+            <p class="hero-role">3D Vision<span class="sep">/</span>Visual SLAM<span class="sep">/</span>Robot Perception</p>
             <p class="hero-lede">
               I’m a final-year Erasmus Mundus scholar in Image Processing and Computer Vision, based in Bordeaux.
-              I work on <em>3D geometric vision</em>: recovering camera pose and scene structure from images, for
-              semantic mapping, navigation and registration. I also build vision systems deployed in remote environments.
+              I work on <em>3D geometric vision</em>: recovering camera pose and scene structure from images so that a
+              robot or agent can map, understand and move through its surroundings. I have built online 3D semantic SLAM
+              on feed-forward geometry, 3D generative models with careful evaluation under domain shift, and vision
+              systems that run unattended in remote forests.
             </p>
             <p class="hero-lede">
               I’ll join <a class="inline-link" href="#ge-healthcare">GE HealthCare as a research intern</a> for my master’s
@@ -1045,18 +1047,18 @@
         <div class="interests reveal" aria-label="Research interests">
           <div class="interest">
             <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-cube"/></svg></span>
-            <h3>3D vision &amp; visual SLAM</h3>
-            <p>Feed-forward geometry, camera pose estimation and registration, and semantic 3D maps that stay consistent over long sequences.</p>
+            <h3>3D reconstruction &amp; visual SLAM</h3>
+            <p>Feed-forward geometry models such as VGGT, submap alignment, and maps that stay consistent over long sequences.</p>
           </div>
           <div class="interest">
             <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-cube"/></svg></span>
-            <h3>Embodied vision &amp; autonomous systems</h3>
-            <p>Scene understanding, object tracking and point-cloud geometry that connect perception to navigation.</p>
+            <h3>Scene understanding for robots</h3>
+            <p>Object-level semantic 3D maps, tracking and floor-plane maps that connect perception to navigation.</p>
           </div>
           <div class="interest">
             <span class="interest-icon"><svg class="i" aria-hidden="true"><use href="#i-mountain"/></svg></span>
-            <h3>Reliable perception</h3>
-            <p>Evaluating models under domain shift and bringing vision systems into demanding outdoor deployments.</p>
+            <h3>Pose estimation &amp; registration</h3>
+            <p>Aligning views across time, sensors and modalities, from camera poses in SLAM to 2D/3D registration at GE HealthCare.</p>
           </div>
         </div>
       </div>
@@ -1199,13 +1201,14 @@
             <p class="card-sub">Anatomy-conditioned 3D generation for brain-MRI harmonization.</p>
             <div class="card-text">
               <p>
-                Developing conditional flow matching in a frozen pretrained 3D VAE’s latent space, conditioned on
-                tissue maps and a target-site label. A 3D U-Net generator and an anatomy-consistency loss aim to
-                change acquisition appearance while preserving anatomical structure.
+                LATCH regenerates each scan as a target site from its anatomy alone. A flow-matching 3D U-Net works in
+                the latent space of a frozen pretrained 3D MRI autoencoder, starts from noise, and is conditioned on
+                tissue maps and the scan’s local intensity rank, which keeps fine geometry but not intensity values.
               </p>
               <p>
-                Evaluation is ongoing with retrained site classifiers, anatomical overlap across 133 structures and
-                travelling-subject consistency. Supervised by Dr. Pierrick Coupé and Dr. José M. Martínez.
+                Compared with STGAN, IGUANe and HACA3 on shared inputs, with site classifiers retrained on each method’s
+                outputs and anatomical agreement over 133 structures. Paper in preparation, supervised by
+                Dr. Pierrick Coupé and Dr. José M. Martínez.
               </p>
             </div>
             <div class="card-foot">
@@ -1342,7 +1345,7 @@
             <h3>Erasmus Mundus Joint Master’s in Image Processing &amp; Computer Vision</h3>
             <p class="tl-org"><a href="https://ipcv.eu/" target="_blank" rel="noopener">IPCV</a> · Budapest, Madrid and Bordeaux</p>
             <p class="tl-text">Final year of the joint programme across Pázmány Péter Catholic University, Universidad Autónoma de Madrid and Université de Bordeaux. Academic honours at Pázmány (4.94/5), and 8.66/10 at UAM.</p>
-            <p class="tl-text">Current research on 3D generative modelling and evaluation under domain shift, supervised by Dr. Pierrick Coupé (LaBRI) and Dr. José M. Martínez (UAM).</p>
+            <p class="tl-text">Research on <a class="inline-link" href="#latch">LATCH</a>, 3D generative modelling evaluated under domain shift, supervised by Dr. Pierrick Coupé (LaBRI) and Dr. José M. Martínez (UAM).</p>
           </div>
         </li>
         <li class="tl-item reveal">
@@ -1388,8 +1391,8 @@
           <h2 id="contact-title">Seeking a funded PhD from September&nbsp;2027</h2>
           <p>
             I’m looking for funded PhD opportunities in Europe in 3D perception for embodied and robotic systems.
-            I’d welcome conversations with supervisors working on 3D scene understanding, geometric learning or
-            perception for navigation, with a preferred start in September 2027.
+            I’d welcome conversations with supervisors working on learned 3D reconstruction and SLAM, 3D scene
+            understanding for robots, or visual localisation and registration, with a start in September 2027.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="mailto:islammuqsit7@gmail.com">
