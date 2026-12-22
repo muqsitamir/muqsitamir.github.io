@@ -691,6 +691,9 @@
     .more-row p { color: var(--text-2); font-size: 14.5px; }
     .more-row .i { color: var(--text-3); transition: transform 0.15s, color 0.15s; }
     .more-row:hover .i { color: var(--accent-ink); transform: translate(2px, -2px); }
+    .more-row.has-media { grid-template-columns: 220px minmax(0, 1fr) minmax(0, 360px) auto; }
+    .more-row .media-credit { display: block; margin-top: 4px; font-size: 13px; color: var(--text-3); }
+    .more-row img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 10px; }
 
     /* ---------- Background ---------- */
     .timeline { margin-top: 32px; }
@@ -846,6 +849,8 @@
       .step-k { grid-row: span 2; }
       .step strong { margin-top: 0; }
       .step::after { top: auto; bottom: -20px; right: auto; left: 50%; transform: translateX(-50%) rotate(90deg); }
+      .more-row.has-media { grid-template-columns: 220px minmax(0, 1fr) auto; }
+      .more-row.has-media picture { grid-column: 2; grid-row: 2; max-width: 440px; }
     }
 
     @media (max-width: 900px) {
@@ -898,6 +903,8 @@
       .more-row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; }
       .more-row p { grid-column: 1; grid-row: 2; }
       .more-row .i { grid-column: 2; grid-row: 1 / span 2; }
+      .more-row.has-media { grid-template-columns: minmax(0, 1fr) auto; }
+      .more-row.has-media picture { grid-column: 1 / -1; grid-row: 3; max-width: none; margin-top: 10px; }
       .contact { padding: 26px 22px; margin-top: 80px; }
       .contact-item { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 12px; padding: 10px 12px; font-size: 14px; }
       .contact-item .ci { width: 36px; height: 36px; }
@@ -1287,9 +1294,13 @@
           <div class="more-head">
             <span class="eyebrow">More on GitHub</span>
           </div>
-          <a class="more-row" href="https://github.com/muqsitamir/kitti-mot-2D" target="_blank" rel="noopener">
+          <a class="more-row has-media" href="https://github.com/muqsitamir/kitti-mot-2D" target="_blank" rel="noopener">
             <strong>KITTI MOT 2D</strong>
-            <p>SORT multi-object tracking on KITTI: data association, Kalman filtering, track management, and evaluation.</p>
+            <p>SORT multi-object tracking on KITTI: data association, Kalman filtering, track management, and evaluation. <span class="media-credit">Tracks on YOLO detections. Video: KITTI (CC BY-NC-SA 3.0).</span></p>
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="images/kitti-tracking-still.webp" />
+              <img src="images/kitti-tracking.webp" alt="Street video with numbered boxes following a cyclist, a car and a person at a kiosk" width="720" height="216" loading="lazy" decoding="async" />
+            </picture>
             <svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
           </a>
           <a class="more-row" href="https://github.com/muqsitamir/EMG_fatigue_detection" target="_blank" rel="noopener">
