@@ -597,6 +597,22 @@
       color: var(--text-3);
     }
 
+    .card-figure { margin: 18px 0 0; }
+    .card-figure .shots { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .shots.wild { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); aspect-ratio: 2.04 / 1; }
+    .shots.wild img:first-child { object-position: left bottom; }
+    .shots img {
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+    }
+    .shots img:first-child { grid-row: 1 / span 2; }
+    .card-figure figcaption { margin-top: 10px; font-size: 13px; line-height: 1.55; color: var(--text-3); }
+
     .pipeline {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -1272,19 +1288,33 @@
             </div>
             <h3>Conservation Vision Systems</h3>
             <p class="card-sub">Wildlife monitoring and early forest-fire detection in remote forests.</p>
+            <figure class="card-figure">
+              <div class="shots wild">
+                <img src="images/lums-snow-leopard.jpg" alt="Camera-trap frame from Passu Glacier with a detection box around a snow leopard" width="640" height="480" loading="lazy" decoding="async" />
+                <img src="images/lums-forest-tower.jpg" alt="Camera and weather-station towers above a forested valley" width="720" height="540" loading="lazy" decoding="async" />
+                <img src="images/lums-camera-install.jpg" alt="The team deploying a solar-powered camera on a rocky mountainside" width="800" height="600" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>A snow leopard flagged by the team’s camera trap (via <a class="inline-link" href="https://www.raspberrypi.com/news/powering-coexistence-how-raspberry-pi-technology-is-helping-wwf-protect-wildlife-and-communities-in-pakistan/" target="_blank" rel="noopener">Raspberry Pi</a>), a forest-fire tower (<a class="inline-link" href="https://wit.lums.edu.pk/research-stories/Embracing-IoT-and-AI-for-Forest-Protection-Lessons-Learned-and-the-Path-Forward-for-the-Forest-Fire-Detection-Early-Warning-System" target="_blank" rel="noopener">LUMS</a>), and us deploying a solar-powered camera in the mountains.</figcaption>
+            </figure>
             <div class="card-text">
               <p>
-                Two WWF-supported systems from my time at the LUMS Computer Vision &amp; Graphics Lab: species detection
-                from camera traps, and early fire detection from remote camera feeds. I fine-tuned MegaDetector,
-                YOLO-family models and CLIP on field data to cut false alarms from environmental motion, and built the
-                inference, visualization and monitoring around them so they could run unattended.
+                For two years I <b>led the end-to-end development</b> of two WWF-supported systems at the LUMS Computer
+                Vision &amp; Graphics Lab: species detection from camera traps, and early fire detection from remote
+                camera feeds.
               </p>
+              <p>
+                I fine-tuned MegaDetector, YOLO-family models and CLIP on field data to cut false alarms from
+                environmental motion, built the backend, APIs, dashboards and monitoring so the systems could run
+                unattended, and carried out deployment and field validation in Gilgit-Baltistan, Khyber and Mansehra.
+              </p>
+              <p class="card-note">Supervised by Dr. Murtaza Taj (LUMS).</p>
             </div>
             <div class="card-foot">
               <div class="tags"><span class="tag">MegaDetector</span><span class="tag">YOLO</span><span class="tag">CLIP</span><span class="tag">Deployment</span></div>
               <div class="links">
                 <a class="link-chip" href="https://tpilums.org.pk/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Wildlife monitoring</a>
                 <a class="link-chip" href="https://forestwatch.org.pk/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Forest fire</a>
+                <a class="link-chip" href="https://cvlab.lums.edu.pk/muqsit-islam/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>Lab profile</a>
               </div>
             </div>
           </article>
@@ -1360,7 +1390,7 @@
             <span class="eyebrow">Research</span>
             <h3>Research Assistant to Dr. Murtaza Taj</h3>
             <p class="tl-org"><a href="https://cvlab.lums.edu.pk/muqsit-islam/" target="_blank" rel="noopener">Computer Vision &amp; Graphics Lab, LUMS</a> · Lahore</p>
-            <p class="tl-text">Built and deployed the wildlife-monitoring and forest-fire systems with WWF, including field validation in Gilgit-Baltistan, Khyber and Mansehra.</p>
+            <p class="tl-text">Led the end-to-end development of the wildlife-monitoring and forest-fire systems with WWF, from the models and backend to deployment and field validation in Gilgit-Baltistan, Khyber and Mansehra.</p>
           </div>
         </li>
         <li class="tl-item reveal">
