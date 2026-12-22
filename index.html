@@ -600,6 +600,7 @@
     .card-figure { margin: 18px 0 0; }
     .card-figure .shots { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 8px; }
     .shots.wild { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); aspect-ratio: 2.04 / 1; }
+    .shots.semg { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); aspect-ratio: 2.04 / 1; }
     .shots.wild img:first-child { object-position: left bottom; }
     .shots img {
       width: 100%;
@@ -611,6 +612,7 @@
       background: #fff;
     }
     .shots img:first-child { grid-row: 1 / span 2; }
+    .shots img.plot { object-fit: contain; padding: 4px; }
     .card-figure figcaption { margin-top: 10px; font-size: 13px; line-height: 1.55; color: var(--text-3); }
 
     .pipeline {
@@ -1318,6 +1320,38 @@
               </div>
             </div>
           </article>
+
+          <!-- sEMG fatigue -->
+          <article class="card reveal" id="semg">
+            <div class="card-top">
+              <span class="eyebrow">Biosignals · Machine learning</span>
+              <span class="badge">Open source</span>
+            </div>
+            <h3>sEMG Fatigue Detection</h3>
+            <p class="card-sub">A Python toolbox that detects muscle fatigue during resistance training.</p>
+            <figure class="card-figure">
+              <div class="shots semg">
+                <img src="images/semg-lab.jpg" alt="One person fitting surface electrodes to another’s upper arm in a lab" width="493" height="641" loading="lazy" decoding="async" />
+                <img class="plot" src="images/semg-filtering.png" alt="Raw and bandpass-filtered EMG signal over one set" width="749" height="207" loading="lazy" decoding="async" />
+                <img class="plot" src="images/semg-repetitions.png" alt="EMG envelope of the same set with a marker on each detected repetition" width="749" height="207" loading="lazy" decoding="async" />
+              </div>
+              <figcaption>Fitting the electrodes in the lab, one set’s raw and filtered signal (top), and the repetitions found in it (bottom).</figcaption>
+            </figure>
+            <div class="card-text">
+              <p>
+                The toolbox filters a surface EMG recording, splits it into repetitions and classifies each one from its
+                RMS and median frequency, so that a warning fires when fatigue sets in. Of the 26 sessions with both a
+                labelled onset and a warning, <b>23 had the warning within two repetitions</b> of that onset.
+              </p>
+            </div>
+            <div class="card-foot">
+              <div class="tags"><span class="tag">Signal processing</span><span class="tag">scikit-learn</span><span class="tag">Python package</span></div>
+              <div class="links">
+                <a class="link-chip" href="https://github.com/muqsitamir/EMG_fatigue_detection" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Code</a>
+                <a class="link-chip" href="https://pypi.org/project/emg-fatigue-detection-toolbox/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg>PyPI</a>
+              </div>
+            </div>
+          </article>
         </div>
 
         <div class="more reveal">
@@ -1331,11 +1365,6 @@
               <source media="(prefers-reduced-motion: reduce)" srcset="images/kitti-tracking-still.webp" />
               <img src="images/kitti-tracking.webp" alt="Street video with numbered boxes following a cyclist, a car and a person at a kiosk" width="720" height="216" loading="lazy" decoding="async" />
             </picture>
-            <svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
-          </a>
-          <a class="more-row" href="https://github.com/muqsitamir/EMG_fatigue_detection" target="_blank" rel="noopener">
-            <strong>sEMG fatigue detection</strong>
-            <p>A Python toolbox that detects muscle fatigue from surface EMG during resistance training.</p>
             <svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
           </a>
         </div>
