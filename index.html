@@ -1197,17 +1197,19 @@
               <span class="eyebrow">3D generative modelling · Domain shift</span>
               <span class="badge warn">In progress</span>
             </div>
-            <h3>LATCH</h3>
+            <h3>ARGENT</h3>
             <p class="card-sub">Anatomy-conditioned 3D generation for brain-MRI harmonization.</p>
             <div class="card-text">
               <p>
-                LATCH regenerates each scan as a target site from its anatomy alone. A flow-matching 3D U-Net works in
-                the latent space of a frozen pretrained 3D MRI autoencoder, starts from noise, and is conditioned on
-                tissue maps and the scan’s local intensity rank, which keeps fine geometry but not intensity values.
+                ARGENT redraws each scan from noise with the appearance of a target site. A flow-matching 3D U-Net works
+                in the latent space of a frozen pretrained 3D MRI autoencoder and is conditioned on tissue maps and the
+                scan’s local intensity rank, which keeps fine geometry but not intensity values.
               </p>
               <p>
-                Compared with STGAN, IGUANe and HACA3 on shared inputs, with site classifiers retrained on each method’s
-                outputs and anatomical agreement over 133 structures. Paper in preparation, supervised by
+                On 109 held-out scans from 17 sites, site classification from 1&nbsp;mm texture fell from 0.99 to
+                <b>0.70 balanced accuracy</b>, clearly below retrained IGUANe (0.94) and Hache et al. (0.90); the
+                comparison with HACA3 (0.79) is inconclusive. On nine people rescanned across scanners, changing scanner
+                added less error than with any of these three. Paper in preparation, supervised by
                 Dr. Pierrick Coupé and Dr. José M. Martínez.
               </p>
             </div>
